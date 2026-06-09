@@ -1,16 +1,104 @@
-# React + Vite
+# 🎸 GuitarLA - Carrito de Compras con React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web desarrollada con React que simula una tienda de guitarras con funcionalidad completa de carrito de compras.
 
-Currently, two official plugins are available:
+## 📚 Objetivo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+El objetivo de este proyecto es practicar los fundamentos de React mediante la construcción de una aplicación interactiva que permita:
 
-## React Compiler
+* Visualizar productos.
+* Agregar productos al carrito.
+* Incrementar y disminuir cantidades.
+* Eliminar productos del carrito.
+* Persistir la información usando Local Storage.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🚀 Tecnologías utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React
+* JavaScript (ES6+)
+* Vite
+* HTML5
+* CSS3
+* Bootstrap
+
+---
+
+## 🧠 Conceptos de React aplicados
+
+### Hooks
+
+* `useState`
+* `useEffect`
+* `useMemo`
+
+### Manejo de estado
+
+* Estado global del carrito.
+* Actualización inmutable de arrays y objetos.
+* Renderizado reactivo.
+
+### Renderizado dinámico
+
+* Listado de productos mediante `.map()`.
+* Renderizado condicional.
+* Uso de `key` en listas.
+
+### Persistencia
+
+* Almacenamiento del carrito en Local Storage.
+* Recuperación automática de datos al recargar la aplicación.
+
+---
+
+## ✨ Funcionalidades
+
+### Catálogo de productos
+
+Visualización de una colección de guitarras con:
+
+* Imagen
+* Nombre
+* Descripción
+* Precio
+
+### Carrito de compras
+
+Permite:
+
+* Agregar productos.
+* Incrementar cantidad.
+* Reducir cantidad.
+* Eliminar productos.
+* Vaciar carrito completo.
+
+### Reglas implementadas
+
+* Cantidad mínima: 1 unidad.
+* Cantidad máxima: 5 unidades por producto.
+* Evita duplicar productos en el carrito.
+
+### Persistencia de datos
+
+El carrito permanece guardado incluso después de cerrar o actualizar el navegador gracias al uso de Local Storage.
+
+---
+
+## 💡 Aprendizajes obtenidos
+
+Durante este proyecto practiqué:
+
+* Manejo de estado con React.
+* Comunicación entre componentes mediante props.
+* Uso de hooks para optimización y persistencia.
+* Manipulación de arrays y objetos con JavaScript moderno.
+* Implementación de lógica de negocio en una aplicación frontend.
+
+---
+
+## 👨‍💻 Autor
+
+Desarrollado como parte de mi proceso de aprendizaje en React y desarrollo Frontend.
+
+
